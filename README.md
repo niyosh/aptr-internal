@@ -1,4 +1,4 @@
-# apty-internal
+# aptr-internal
 
 A dedicated **internal network** recon scanner — a fork of the APTR engine,
 **no AI**, that just runs the tools and **saves their raw output** for you to
