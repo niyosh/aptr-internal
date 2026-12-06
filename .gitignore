@@ -1,0 +1,22 @@
+# --- Never commit: scan output + per-project data / secrets ---------------
+reconoutput/
+.ad_creds
+**/.ad_creds
+.env
+*.env.local
+
+# Per-run control / state
+.control/
+.tasks/
+
+# --- Python caches --------------------------------------------------------
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# --- OS / editor cruft ----------------------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
